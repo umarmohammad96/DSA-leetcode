@@ -33,6 +33,7 @@
 | [0303-range-sum-query-immutable](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0403-frog-jump](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0403-frog-jump) |
 | [0435-non-overlapping-intervals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0496-next-greater-element-i) |
 | [0704-binary-search](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0739-daily-temperatures) |
@@ -78,6 +79,7 @@
 | [0283-move-zeroes](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0392-is-subsequence) |
+| [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0922-sort-array-by-parity-ii) |
 ## Greedy
@@ -87,6 +89,7 @@
 | [0055-jump-game](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0055-jump-game) |
 | [0179-largest-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0860-lemonade-change) |
 ## String
 |  |
@@ -141,6 +144,7 @@
 | [0088-merge-sorted-array](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0088-merge-sorted-array) |
 | [0179-largest-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0179-largest-number) |
 | [0435-non-overlapping-intervals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0435-non-overlapping-intervals) |
+| [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -216,6 +220,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
