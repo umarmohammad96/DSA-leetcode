@@ -58,6 +58,7 @@
 | [0037-sudoku-solver](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0219-contains-duplicate-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0496-next-greater-element-i) |
@@ -74,6 +75,7 @@
 | [0088-merge-sorted-array](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0234-palindrome-linked-list) |
@@ -258,12 +260,14 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0234-palindrome-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0142-linked-list-cycle-ii) |
 ## Matrix
 |  |
 | ------- |
