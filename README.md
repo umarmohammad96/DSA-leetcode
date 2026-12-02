@@ -42,6 +42,7 @@
 | [0860-lemonade-change](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0860-lemonade-change) |
 | [0905-sort-array-by-parity](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -63,6 +64,7 @@
 | [0219-contains-duplicate-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0496-next-greater-element-i) |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1248-count-number-of-nice-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -107,6 +109,7 @@
 | [0344-reverse-string](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0344-reverse-string) |
 | [0392-is-subsequence](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0392-is-subsequence) |
 | [0424-longest-repeating-character-replacement](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Math
@@ -155,6 +158,7 @@
 | [0455-assign-cookies](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0455-assign-cookies) |
 | [0905-sort-array-by-parity](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0922-sort-array-by-parity-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
@@ -300,4 +304,16 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0062-unique-paths) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
