@@ -51,6 +51,7 @@
 | [1512-number-of-good-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1512-number-of-good-pairs) |
 | [1534-count-good-triplets](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1534-count-good-triplets) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Hash Table
 |  |
@@ -312,6 +313,7 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -324,4 +326,20 @@
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Graph Theory
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
