@@ -112,6 +112,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Math
 |  |
 | ------- |
@@ -245,6 +246,7 @@
 | [0234-palindrome-linked-list](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0739-daily-temperatures) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -318,4 +320,8 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1202-smallest-string-with-swaps) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
