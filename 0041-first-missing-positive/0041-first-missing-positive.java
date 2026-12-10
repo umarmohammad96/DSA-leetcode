@@ -1,14 +1,24 @@
 class Solution {
     public int firstMissingPositive(int[] nums) {
-        TreeSet<Integer> hs = new TreeSet<>();
-        for(int x : nums){
-            if(x>0) hs.add(x);
+        int n = nums.length;
+
+        // Place each number x in [1, n] at index x - 1
+        for (int i = 0; i < n; i++) {
+            while (nums[i] >= 1 && nums[i] <= n && nums[nums[i] - 1] != nums[i]) {
+                int targetIdx = nums[i] - 1;
+                int temp = nums[i];
+                nums[i] = nums[targetIdx];
+                nums[targetIdx] = temp;
+            }
         }
-        int n = 1;
-        for(int y : hs){
-            if(y != n) return n;
-            n++;
+
+        // First index i where nums[i] != i + 1 gives the missing positive (i + 1)
+        for (int i = 0; i < n; i++) {
+            if (nums[i] != i + 1) {
+                return i + 1;
+            }
         }
-        return n;
+
+        return n + 1;
     }
 }
