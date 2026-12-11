@@ -31,6 +31,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0303-range-sum-query-immutable) |
 | [0403-frog-jump](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0403-frog-jump) |
@@ -208,6 +209,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0209-minimum-size-subarray-sum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0219-contains-duplicate-ii) |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
 | [0424-longest-repeating-character-replacement](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [1248-count-number-of-nice-subarrays](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/1248-count-number-of-nice-subarrays) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
@@ -342,4 +344,20 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/2097-valid-arrangement-of-pairs) |
+## Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
