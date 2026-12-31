@@ -62,6 +62,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0037-sudoku-solver](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0141-linked-list-cycle) |
@@ -115,6 +116,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0020-valid-parentheses) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0058-length-of-last-word](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0125-valid-palindrome) |
 | [0179-largest-number](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0179-largest-number) |
@@ -223,6 +225,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0209-minimum-size-subarray-sum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0219-contains-duplicate-ii](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0219-contains-duplicate-ii) |
 | [0239-sliding-window-maximum](https://github.com/umarmohammad96/umarmohammad96-DSA/tree/master/0239-sliding-window-maximum) |
